@@ -70,8 +70,8 @@ If images are not present in the repo or the path is incorrect, GitHub will show
 
 ## Author
 
-**Madan N** — Data Analyst
-📧 [madan23112002@gmail.com](mailto:madan23112002@gmail.com)
+**Madan N** — Data Analyst <br />
+📧 [madan23112002@gmail.com](mailto:madan23112002@gmail.com) <br />
 💼 [LinkedIn](https://www.linkedin.com/in/madan-n-4a1a80327/)
 
 ---
