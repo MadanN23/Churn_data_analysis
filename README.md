@@ -31,17 +31,14 @@ Raw data (`Customer_Data.csv`) was cleaned in SQL (nulls replaced) and saved as 
 
 Below are the dashboard images used in this repository. **Make sure both image files are placed in an `images/` folder at the repository root** with the exact filenames shown below so GitHub renders them correctly.
 
-```
-/images/summary_dashboard.png
-/images/prediction_dashboard.png
-```
 
 If images are not present in the repo or the path is incorrect, GitHub will show broken or empty image placeholders. To center images on the README and provide captions, the following markdown (or the equivalent HTML) is used:
 
 ### Summary Dashboard
 
 <p align="center">
-  <img src="images/summary_dashboard.png" alt="Summary Dashboard" width="800">
+  <img width="1298" height="736" alt="Summary" src="https://github.com/user-attachments/assets/ea8bbabd-e8b2-4d32-bb17-d5f5e3ee0b2a" />
+
 </p>
 
 *Caption: Summary view showing churn trends and key metrics.*
@@ -49,7 +46,8 @@ If images are not present in the repo or the path is incorrect, GitHub will show
 ### Prediction Dashboard
 
 <p align="center">
-  <img src="images/prediction_dashboard.png" alt="Prediction Dashboard" width="800">
+<img width="1301" height="745" alt="Prediction" src="https://github.com/user-attachments/assets/70acbeb9-8544-4e61-823e-708f20e1194f" />
+
 </p>
 
 *Caption: Prediction analysis integrating model output (`Joined Prediction Data.csv`) to surface high-risk customers.*
